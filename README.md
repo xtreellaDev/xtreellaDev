@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Erik 👋
 
-<!--
-**xtreellaDev/xtreellaDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused developer working with Python and modern web technologies, with hands-on experience contributing to real-world open source projects.
 
-Here are some ideas to get you started:
+## 🚀 What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Build backend systems and APIs
+* Work with databases and data pipelines
+* Contribute to and collaborate on open-source projects
+
+## 🧩 Open Source Contributions
+
+* **drt**
+
+  * Added parametrized contract tests to ensure `describe()` consistency across configurations
+  * Helped prevent potential CLI runtime errors
+
+* **Astradial**
+
+  * Implemented a production-ready `/api/healthz` endpoint
+  * Added Docker health checks for service monitoring
+
+## 🛠 Tech Stack
+
+* Python (Django, scripting)
+* TypeScript / Next.js
+* Docker & Linux
+* SQL / relational databases
+
+## 🧠 Experience
+
+* Writing automated tests with `pytest`
+* Working with real-world codebases and maintainers
+* Using Git workflows (rebase, PRs, code reviews)
+
+## 📫 Contact
+
+[estrella.erik.04@gmail.com](mailto:estrella.erik.04@gmail.com)
